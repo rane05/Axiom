@@ -1,0 +1,5 @@
+{
+  "name": "AI Hair & Look Analyzer",
+  "description": "A smart system that analyzes your face, hair, and skin to provide personalized grooming, hairstyle, and skincare recommendations.",
+  "requestFramePermissions": ["camera"]
+}

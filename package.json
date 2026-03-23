@@ -1,0 +1,19 @@
+{
+  "name": "axiom-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "client": "npm run dev --prefix frontend",
+    "server": "npm run dev --prefix backend",
+    "dev": "node node_modules/concurrently/dist/bin/concurrently.js -n \"WEB,API\" -c \"cyan,magenta\" \"npm run client\" \"npm run server\"",
+    "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
